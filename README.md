@@ -1,6 +1,6 @@
 # Manifest Architecture Demo
 
-从智瞳篮途（Hoop Pupil）抽出的 Vue 页面调度示例。通过图片搜索和表单生成两个页面，观察一句输入如何匹配页面能力、触发动作并读取结果。
+从[智瞳篮途（Hoop Pupil）](https://github.com/Yukibei/HoopPupil)抽出的 Vue 页面调度示例。通过图片搜索和表单生成两个页面，观察一句输入如何匹配页面能力、触发动作并读取结果。
 
 ## 运行示例
 
@@ -37,6 +37,6 @@ flowchart LR
 
 ## 与智瞳篮途的关系
 
-主项目在管理 Web 的 ballshow-front/BallShow/src/components/ai-agent 下实现页面能力注册与动作适配。此示例可独立运行，无需篮球业务数据库、模型权重或外部 API 密钥。
+主项目在管理 Web 的 [ai-agent 组件目录](https://github.com/Yukibei/HoopPupil/tree/main/ballshow-front/BallShow/src/components/ai-agent) 下实现页面能力注册与动作适配。此示例可独立运行，无需篮球业务数据库、模型权重或外部 API 密钥。
 
 [设计说明](DESIGN.md) · [MIT 许可](LICENSE)
